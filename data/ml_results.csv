@@ -1,0 +1,3 @@
+model,MAE_inpatients_per_million
+Naive (today = in 14 days),23.8
+Gradient boosting,18.8

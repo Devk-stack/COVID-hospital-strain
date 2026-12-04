@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+covid.csv
+vax.csv
+vax_mfr.csv
