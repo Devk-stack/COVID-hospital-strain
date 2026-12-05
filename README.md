@@ -4,7 +4,6 @@
 
 ![Key chart](charts/01_peak_strain.png)
 
-
 ## The answer
 Hospitals filled about **9 days after case counts rose**, and the most stretched system reached **25% of all beds** at peak. Case data was therefore an actionable early-warning signal, and vaccination cut the hospital burden per case by roughly **51%**.
 
@@ -20,7 +19,7 @@ Hospitals filled about **9 days after case counts rose**, and the most stretched
 
 ![05 ml forecast](charts/05_ml_forecast.png)
 
-_Interactive dashboard: download `dashboard.html` and open it in any browser (GitHub shows HTML files as code, not as a page)._
+*Interactive dashboard: [open it live](https://devk-stack.github.io/COVID-hospital-strain/dashboard.html) (also in the repo as `dashboard.html`).*
 
 ## What we found
 1. **Strain was concentrated.** Serbia peaked at 25% of total beds; the top four systems exceeded 22%.
@@ -36,10 +35,6 @@ _Interactive dashboard: download `dashboard.html` and open it in any browser (Gi
 - Use vaccine-era ratios, not early-pandemic ratios, in wave scenarios.
 - Mandate standard inpatient reporting.
 - Pilot a 14-day ML forecast (21% more accurate than the naive baseline) to pre-
-
-> **[Open the live dashboard](https://devk-stack.github.io/COVID-hospital-strain/dashboard.html)** · [Excel models](excel/) · [Charts](charts/)
-
-![Key chart](charts/01_peak_strain.png)position staff.
 
 > **Data note:** Beds are the latest total hospital beds per 1,000 (not COVID-designated beds) and inpatient definitions differ by country, so 'strain' is a relative index, not an exact occupancy rate.
 
