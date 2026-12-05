@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Interactive dashboard is generated output; keep it out of the language stats
+dashboard.html linguist-generated=true
