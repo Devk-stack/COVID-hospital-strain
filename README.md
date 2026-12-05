@@ -31,7 +31,11 @@ _Interactive dashboard: download `dashboard.html` and open it in any browser (Gi
 - Size buffers on wave-peak scenarios, not on bed counts or age alone (correlation with strain -0.22 and -0.13).
 - Use vaccine-era ratios, not early-pandemic ratios, in wave scenarios.
 - Mandate standard inpatient reporting.
-- Pilot a 14-day ML forecast (21% more accurate than the naive baseline) to pre-position staff.
+- Pilot a 14-day ML forecast (21% more accurate than the naive baseline) to pre-
+
+> **[Open the live dashboard](https://devk-stack.github.io/COVID-hospital-strain/dashboard.html)** · [Excel models](excel/) · [Charts](charts/)
+
+![Key chart](charts/01_peak_strain.png)position staff.
 
 > **Data note:** Beds are the latest total hospital beds per 1,000 (not COVID-designated beds) and inpatient definitions differ by country, so 'strain' is a relative index, not an exact occupancy rate.
 
