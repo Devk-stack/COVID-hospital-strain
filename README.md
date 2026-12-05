@@ -1,5 +1,9 @@
 # COVID-19: how close did health systems come to capacity?
 
+> **[Open the live dashboard](https://devk-stack.github.io/COVID-hospital-strain/dashboard.html)** · [Excel models](excel/) · [Charts](charts/)
+
+![Key chart](charts/01_peak_strain.png)
+
 
 ## The answer
 Hospitals filled about **9 days after case counts rose**, and the most stretched system reached **25% of all beds** at peak. Case data was therefore an actionable early-warning signal, and vaccination cut the hospital burden per case by roughly **51%**.
